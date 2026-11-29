@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Popular Trading Co | Bearings, V-Belts & Industrial Supplies, Bengaluru</title>
+<meta name="description" content="Authorized dealer for Fenner, PIX, Taparia, Unbrako and Karam. 50,000+ industrial products at wholesale prices with GST invoices. SJP Road, Bengaluru, since 1999.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: an established industrial distributor
+   IDEA an engineering supply catalogue: clear categories, spec chips, part-number ordering
+   PICTURE hero mosaic of the real product photos beside the headline
+   COLOUR white ground, deep brand-purple ink bands (#160f2b), logo purple #491f89, WhatsApp green for every quote action
+   TYPE Archivo semi-expanded for headings + Inter for text
+   LAYOUT utility bar, header, dark hero split text/mosaic, stats strip, brands, catalogue grid, why/how, clients, reviews, contact */
+:root{--ink:#14121c;--mute:#5d5a68;--line:#e6e3ee;--soft:#f6f4fa;--brand:#491f89;--brand2:#6a3fc0;--deep:#160f2b;--deep2:#221843;--wa:#1fa855;--wa2:#18904a;--star:#f5a524}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;font-stretch:112%;letter-spacing:-.02em;line-height:1.1;margin:0}
+.in{max-width:1240px;margin:0 auto;padding-left:max(4vw,16px);padding-right:max(4vw,16px)}
+section{padding-block:clamp(56px,7vw,96px)}
+.sh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 40px;margin-bottom:36px}
+.sh h2{font-size:clamp(28px,3.4vw,42px);max-width:20ch}
+.sh p{margin:0;color:var(--mute);max-width:52ch}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:12px 22px;border-radius:10px;font-weight:600;font-size:15px;text-decoration:none;white-space:nowrap;transition:background .2s,border-color .2s}
+.btn svg{width:20px;height:20px;flex:none}
+.wa{background:var(--wa);color:#fff}.wa:hover{background:var(--wa2)}
+.ol{border:1.5px solid rgba(255,255,255,.35);color:#fff}.ol:hover{border-color:#fff}
+.olb{border:1.5px solid var(--line);color:var(--ink)}.olb:hover{border-color:var(--brand)}
+/* top bar + header */
+.top{background:var(--deep);color:#cfc8e6;font-size:13.5px}
+.top .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px;padding-block:9px}
+.top span{white-space:nowrap}.top b{color:#fff;font-weight:500}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .in{display:flex;align-items:center;gap:28px;height:78px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
+.logo img{height:52px;width:auto}
+.logo b{display:block;font:800 19px/1.1 Archivo,sans-serif;font-stretch:115%;letter-spacing:-.01em;color:var(--brand)}
+.logo small{display:block;font-size:12.5px;color:var(--mute)}
+nav{display:flex;gap:26px;font-size:15px;font-weight:500}
+nav a{text-decoration:none;color:#3a3646}nav a:hover{color:var(--brand)}
+header .btn{min-height:44px;padding:10px 18px}
+/* hero */
+.hero{background:var(--deep);color:#fff;padding-block:clamp(48px,6vw,84px) clamp(96px,9vw,120px);position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(55% 70% at 0% 0%,rgba(106,63,192,.45),transparent 70%),linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:100% 100%,48px 48px,48px 48px}
+.hero .in{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:56px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:#ddd5f5;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);padding:6px 14px;border-radius:99px}
+.badge i{width:8px;height:8px;border-radius:50%;background:#3ddc84}
+.hero h1{font-size:clamp(38px,5vw,64px);margin:22px 0 20px;max-width:14ch}
+.hero p.l{font-size:18px;color:#cfc8e6;max-width:50ch;margin:0 0 30px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.trust{display:flex;flex-wrap:wrap;gap:12px 30px;margin-top:34px;padding-top:26px;border-top:1px solid rgba(255,255,255,.12);font-size:14.5px;color:#cfc8e6}
+.trust b{display:block;color:#fff;font:700 20px Archivo,sans-serif}
+.stars{color:var(--star);letter-spacing:2px}
+.mosaic{display:grid;grid-template-columns:1.2fr 1fr;grid-template-rows:200px 200px;gap:14px}
+.mosaic figure{margin:0;border-radius:14px;overflow:hidden;position:relative;background:#2a2147}
+.mosaic figure:first-child{grid-row:span 2}
+.mosaic img{width:100%;height:100%;object-fit:cover}
+.mosaic figcaption{position:absolute;left:12px;bottom:12px;background:rgba(22,15,43,.82);color:#fff;font-size:13px;font-weight:600;padding:5px 11px;border-radius:6px}
+/* stats */
+.stats{margin-top:-58px;position:relative;z-index:2;padding:0}
+.stats .grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 18px 40px -24px rgba(22,15,43,.35)}
+.stat{padding:24px 22px;border-left:1px solid var(--line)}.stat:first-child{border-left:0}
+.stat b{display:block;font:800 34px/1 Archivo,sans-serif;font-stretch:110%;color:var(--brand)}
+.stat span{display:block;margin-top:8px;font-size:14px;color:var(--mute)}
+/* brands */
+.auth{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.logo-t{background:#fff;border:1px solid var(--line);border-radius:12px;height:104px;display:flex;align-items:center;justify-content:center;padding:16px;position:relative}
+.logo-t img{max-height:64px;width:auto;object-fit:contain}
+.auth .logo-t{height:128px;border-color:#d9cff0}
+.auth .logo-t::after{content:"Authorized dealer";position:absolute;top:-1px;left:50%;transform:translate(-50%,-50%);background:var(--brand);color:#fff;font-size:11.5px;font-weight:600;padding:3px 10px;border-radius:99px;white-space:nowrap}
+.also{margin-top:30px;display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:12px}
+.also .logo-t{height:80px;padding:12px}.also img{max-height:42px}
+.more{margin-top:22px;font-size:15px;color:var(--mute)}.more a{color:var(--brand);font-weight:600}
+/* catalogue */
+.cat{background:var(--soft)}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:border-color .2s,transform .2s}
+.card:hover{border-color:#c9bce6;transform:translateY(-3px)}
+.card .ph{aspect-ratio:4/3;background:#fff;overflow:hidden}
+.card .ph img{width:100%;height:100%;object-fit:cover}
+.card .bd{padding:18px 18px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card h3{font-size:20px}
+.card p{margin:0;font-size:14.5px;color:var(--mute);line-height:1.55}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:12.5px;font-weight:500;background:var(--soft);border:1px solid var(--line);padding:3px 9px;border-radius:6px;color:#3a3646}
+.card .go{margin-top:auto;padding-top:6px;font-size:14.5px;font-weight:600;color:var(--wa2);text-decoration:none}
+.card .go:hover{text-decoration:underline}
+.card.cta{background:var(--brand);color:#fff;border:0;padding:28px 24px;justify-content:space-between;gap:24px}
+.card.cta h3{font-size:24px}.card.cta p{color:#e2d9f7;font-size:15.5px}
+.card.cta .btn{align-self:flex-start}
+/* why + how */
+.why .in{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:64px;align-items:start}
+.why h2{font-size:clamp(28px,3.4vw,42px)}
+.why .lead{color:var(--mute);margin:18px 0 0;font-size:17px}
+.feats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.feat{border:1px solid var(--line);border-radius:14px;padding:22px}
+.feat .ic{width:44px;height:44px;border-radius:10px;background:#efe9fa;color:var(--brand);display:grid;place-items:center;margin-bottom:14px}
+.feat .ic svg{width:22px;height:22px}
+.feat h3{font-size:18px;margin-bottom:6px}.feat p{margin:0;font-size:14.5px;color:var(--mute)}
+.how{background:var(--deep);color:#fff}
+.how .sh p{color:#cfc8e6}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;counter-reset:s}
+.step{background:var(--deep2);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:26px}
+.step b{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--wa);font:700 18px Archivo,sans-serif;margin-bottom:16px}
+.step h3{font-size:20px;margin-bottom:8px}.step p{margin:0;color:#cfc8e6;font-size:15px}
+.how .ctas{margin-top:32px}
+/* clients + reviews */
+.clients{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.clients .logo-t{height:120px}.clients img{max-height:80px}
+.rv{margin-top:72px}
+.rgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.r{border:1px solid var(--line);border-radius:14px;padding:26px;display:flex;flex-direction:column;gap:14px}
+.r p{margin:0;font-size:16.5px;line-height:1.6}
+.r .who{margin-top:auto;display:flex;align-items:center;gap:12px;font-weight:600}
+.r .av{width:40px;height:40px;border-radius:50%;background:#efe9fa;color:var(--brand);display:grid;place-items:center;font-weight:700}
+.r small{display:block;font-weight:400;color:var(--mute);font-size:13px}
+.gscore{display:flex;align-items:center;gap:14px}
+.gscore b{font:800 40px Archivo,sans-serif}
+.gscore span{color:var(--mute);font-size:14.5px;line-height:1.4}.gscore .stars{color:var(--star)}
+/* contact */
+.contact{background:var(--soft)}
+.contact .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+.cbox{background:#fff;border:1px solid var(--line);border-radius:16px;padding:clamp(24px,3vw,36px)}
+.cbox h2{font-size:clamp(28px,3vw,38px);margin-bottom:22px}
+.dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px 18px;margin:0}
+.dl dt{color:var(--mute);font-size:14px;padding-top:2px}.dl dd{margin:0;font-weight:500}
+.dl a{text-decoration:none}.dl a:hover{color:var(--brand)}
+form{display:grid;gap:14px}
+label{font-size:14px;font-weight:500;display:grid;gap:6px}
+input,textarea{font:inherit;font-size:16px;padding:12px 14px;border:1px solid #d4d0de;border-radius:10px;background:#fff;color:var(--ink);width:100%}
+input:focus,textarea:focus{outline:2px solid var(--brand2);outline-offset:1px;border-color:transparent}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+form .btn{border:0;cursor:pointer;justify-content:center;background:var(--brand);color:#fff}
+form .btn:hover{background:var(--brand2)}
+.ok{display:none;background:#e9f8ef;color:#156c39;border-radius:10px;padding:12px 14px;font-size:15px}
+/* footer */
+footer{background:var(--deep);color:#bdb5d6;font-size:14.5px;padding-block:56px 28px}
+.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+footer h4{color:#fff;font:700 15px Archivo,sans-serif;margin:0 0 14px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+footer a{text-decoration:none}footer a:hover{color:#fff}
+.fl{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.fl img{height:44px;width:auto;border-radius:6px}.fl b{color:#fff;font:800 18px Archivo,sans-serif;font-stretch:115%}
+.copy{margin-top:40px;padding-top:22px;border-top:1px solid rgba(255,255,255,.1);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:13.5px}
+.float{position:fixed;right:20px;bottom:20px;z-index:30;width:58px;height:58px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 10px 24px -6px rgba(0,0,0,.35)}
+.float svg{width:30px;height:30px;color:#fff}
+/* responsive */
+@media(max-width:1080px){nav{display:none}.cards{grid-template-columns:repeat(3,minmax(0,1fr))}.also{grid-template-columns:repeat(5,minmax(0,1fr))}.fg{grid-template-columns:1fr 1fr}}
+@media(max-width:900px){.hero .in,.why .in,.contact .in{grid-template-columns:minmax(0,1fr)}.mosaic{grid-template-rows:170px 170px}.stats .grid{grid-template-columns:repeat(3,minmax(0,1fr))}.stat:nth-child(4){border-left:0}.stat:nth-child(n+4){border-top:1px solid var(--line)}.auth{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:22px}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.rgrid,.steps{grid-template-columns:minmax(0,1fr)}.clients{grid-template-columns:repeat(2,minmax(0,1fr))}.why .in{gap:36px}}
+@media(max-width:600px){.top .in span:nth-child(2),.top .in span:nth-child(3){display:none}header .in{height:68px;gap:12px}.logo img{height:42px}.logo small{display:none}.logo b{font-size:16px}header .btn span{display:none}header .btn{padding:10px 12px}.mosaic{grid-template-columns:1fr 1fr;grid-template-rows:150px 150px}.stats .grid{grid-template-columns:repeat(2,minmax(0,1fr))}.stat{padding:18px 16px}.stat b{font-size:28px}.stat:nth-child(n){border-left:0;border-top:1px solid var(--line)}.stat:nth-child(even){border-left:1px solid var(--line)}.stat:first-child,.stat:nth-child(2){border-top:0}.stat:last-child{grid-column:span 2}.auth{grid-template-columns:repeat(2,minmax(0,1fr))}.also{grid-template-columns:repeat(3,minmax(0,1fr))}.also .logo-t:last-child{display:none}.cards,.feats,.row2{grid-template-columns:minmax(0,1fr)}.fg{grid-template-columns:minmax(0,1fr)}.ctas .btn{flex:1 1 100%;justify-content:center}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.6-.3Z"/></symbol><symbol id="ph" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></symbol></svg>
+
+<div class="top"><div class="in"><span>Open <b>10:30 AM – 7:00 PM</b></span><span>#48 SJP Road, near City Market, Bengaluru 560002</span><span>GSTIN 29ACQPN3601A1ZT</span><span>Call <b>+91 94810 34537</b></span></div></div>
+
+<header><div class="in">
+  <a class="logo" href="#"><img src="assets/logo.png" alt="PTC logo"><span><b>Popular Trading Co</b><small>Industrial supplies since 1999</small></span></a>
+  <nav><a href="#products">Products</a><a href="#brands">Brands</a><a href="#why">About</a><a href="https://www.populartradingco.com/blog">Blog</a><a href="#contact">Contact</a></nav>
+  <a class="btn wa" href="https://wa.me/919481034537"><svg><use href="#wa"/></svg><span>WhatsApp us</span></a>
+</div></header>
+
+<section class="hero"><div class="in">
+  <div>
+    <span class="badge"><i></i>Same-day dispatch across Bengaluru</span>
+    <h1>One supplier for all your industrial needs</h1>
+    <p class="l">Authorized dealer for Fenner, PIX, Taparia, Unbrako and Karam. 50,000+ products at wholesale prices, with GST invoices and an instant quote on WhatsApp.</p>
+    <div class="ctas">
+      <a class="btn wa" href="https://wa.me/919481034537?text=Hi%20Popular%20Trading%20Co%2C%20I%20need%20a%20quote%20for%3A%20"><svg><use href="#wa"/></svg>Get instant quote on WhatsApp</a>
+      <a class="btn ol" href="tel:+919481034537"><svg><use href="#ph"/></svg>+91 94810 34537</a>
+    </div>
+    <div class="trust">
+      <div><b><span class="stars">★★★★★</span> 5.0</b>48 Google reviews</div>
+      <div><b>Since 1999</b>SJP Road, Bengaluru</div>
+      <div><b>ISRO · BHEL · HAL</b>Trusted suppliers</div>
+    </div>
+  </div>
+  <div class="mosaic">
+    <figure><img src="assets/bearings.jpg" alt="Ball bearings"><figcaption>Bearings</figcaption></figure>
+    <figure><img src="assets/hand-tools.jpg" alt="Taparia hand tools"><figcaption>Hand tools</figcaption></figure>
+    <figure><img src="assets/fasteners.jpg" alt="Fasteners"><figcaption>Fasteners</figcaption></figure>
+  </div>
+</div></section>
+
+<div class="stats"><div class="in"><div class="grid">
+  <div class="stat"><b>25+</b><span>Years of experience</span></div>
+  <div class="stat"><b>50K+</b><span>Products in range</span></div>
+  <div class="stat"><b>10K+</b><span>Business partners</span></div>
+  <div class="stat"><b>22+</b><span>States supplied</span></div>
+  <div class="stat"><b>20K+</b><span>Happy customers</span></div>
+</div></div></div>
+
+<section id="brands"><div class="in">
+  <div class="sh"><h2>Dealers and stockists of leading industrial brands</h2><p>Genuine products sourced directly from the manufacturers, so you get original parts with full warranty and a proper GST invoice.</p></div>
+  <div class="auth">
+    <div class="logo-t"><img src="assets/brand-fenner.png" alt="Fenner"></div>
+    <div class="logo-t"><img src="assets/brand-pix.png" alt="PIX"></div>
+    <div class="logo-t"><img src="assets/brand-taparia.png" alt="Taparia"></div>
+    <div class="logo-t"><img src="assets/brand-unbrako.png" alt="Unbrako"></div>
+    <div class="logo-t"><img src="assets/brand-karam.png" alt="Karam"></div>
+  </div>
+  <div class="also">
+    <div class="logo-t"><img src="assets/brand-stanley.png" alt="Stanley"></div>
+    <div class="logo-t"><img src="assets/brand-bosch.png" alt="Bosch"></div>
+    <div class="logo-t"><img src="assets/brand-3m.png" alt="3M"></div>
+    <div class="logo-t"><img src="assets/brand-honeywell.png" alt="Honeywell"></div>
+    <div class="logo-t"><img src="assets/brand-mitutoyo.png" alt="Mitutoyo"></div>
+    <div class="logo-t"><img src="assets/brand-yuken.png" alt="Yuken"></div>
+    <div class="logo-t"><img src="assets/brand-janatics.png" alt="Janatics"></div>
+    <div class="logo-t"><img src="assets/brand-polyhydron.png" alt="Polyhydron"></div>
+    <div class="logo-t"><img src="assets/brand-liberty.png" alt="Liberty"></div>
+    <div class="logo-t"><img src="assets/brand-udyogi.png" alt="Udyogi"></div>
+    <div class="logo-t"><img src="assets/brand-venus.png" alt="Venus"></div>
+    <div class="logo-t"><img src="assets/brand-airmax.png" alt="Airmax"></div>
+    <div class="logo-t"><img src="assets/brand-dongcheng.png" alt="Dong Cheng"></div>
+    <div class="logo-t"><img src="assets/brand-asha.png" alt="Asha"></div>
+    <div class="logo-t"><img src="assets/brand-stnc.png" alt="STNC"></div>
+    <div class="logo-t"><b style="font:700 14px Archivo,sans-serif;color:var(--brand)">+ many more</b></div>
+  </div>
+  <p class="more">Looking for a specific brand? <a href="https://www.populartradingco.com/brands">See all brands we stock →</a></p>
+</div></section>
+
+<section class="cat" id="products"><div class="in">
+  <div class="sh"><h2>Product range</h2><p>Send us a part number, size or photo on WhatsApp and we'll reply with price and availability.</p></div>
+  <div class="cards">
+    <article class="card"><div class="ph"><img src="assets/vbelts.jpg" alt="Fenner and PIX V-belts"></div><div class="bd"><h3>V-Belts</h3><p>Fenner and PIX V-belts, plus cogged and banded belts, for motors, pumps, compressors and crushers.</p><div class="chips"><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span><span>SPA</span><span>SPB</span><span>SPZ</span></div><a class="go" href="https://www.populartradingco.com/v-belts">Get price on WhatsApp →</a></div></article>
+    <article class="card"><div class="ph"><img src="assets/bearings.jpg" alt="Bearings"></div><div class="bd"><h3>Bearings</h3><p>Ball, roller, taper and pillow-block bearings from reputed makes for motors, pumps, gearboxes and conveyors.</p><div class="chips"><span>Ball</span><span>Roller</span><span>Taper</span><span>Pillow-block</span></div><a class="go" href="https://www.populartradingco.com/bearings">Send bearing number →</a></div></article>
+    <article class="card"><div class="ph"><img src="assets/fasteners.jpg" alt="Fasteners"></div><div class="bd"><h3>Fasteners</h3><p>Unbrako Allen cap screws, bolts, nuts and washers, plus stainless steel and anchor fasteners. Bulk or loose.</p><div class="chips"><span>Grade 8.8</span><span>10.9</span><span>12.9</span><span>SS</span></div><a class="go" href="https://www.populartradingco.com/fasteners">Get price on WhatsApp →</a></div></article>
+    <article class="card"><div class="ph"><img src="assets/hand-tools.jpg" alt="Hand tools"></div><div class="bd"><h3>Hand Tools</h3><p>Taparia spanners, pliers, screwdrivers, sockets and complete kits for maintenance, assembly and electrical work.</p><div class="chips"><span>Spanners</span><span>Pliers</span><span>Sockets</span><span>Kits</span></div><a class="go" href="https://www.populartradingco.com/tools">Get price on WhatsApp →</a></div></article>
+    <article class="card"><div class="ph"><img src="assets/power-tools.jpg" alt="Power tools"></div><div class="bd"><h3>Power Tools</h3><p>Drills, angle grinders and cutters from reputed makes for metal, wood and concrete.</p><div class="chips"><span>Drills</span><span>Grinders</span><span>Cutters</span></div><a class="go" href="https://www.populartradingco.com/tools">Get price on WhatsApp →</a></div></article>
+    <article class="card"><div class="ph"><img src="assets/hydraulic.jpg" alt="Hydraulic and pneumatic fittings"></div><div class="bd"><h3>Hydraulic &amp; Pneumatic</h3><p>Valves, fittings, couplings and hoses for factories and machine shops. Tell us size and thread type.</p><div class="chips"><span>Valves</span><span>Fittings</span><span>Hoses</span></div><a class="go" href="https://wa.me/919481034537">Get price on WhatsApp →</a></div></article>
+    <article class="card"><div class="ph"><img src="assets/timing-belts.jpg" alt="Timing belts"></div><div class="bd"><h3>Timing Belts</h3><p>Precise power transmission for automation equipment, conveyors and packaging machines.</p><div class="chips"><span>Share pitch</span><span>Share length</span></div><a class="go" href="https://wa.me/919481034537">Get price on WhatsApp →</a></div></article>
+    <article class="card cta"><div><h3>Can't find what you need?</h3><p style="margin-top:10px">We deal in 50,000+ products including safety equipment. Send a part number or photo and we'll source it for you.</p></div><a class="btn wa" href="https://wa.me/919481034537"><svg><use href="#wa"/></svg>Ask on WhatsApp</a></article>
+  </div>
+</div></section>
+
+<section class="why" id="why"><div class="in">
+  <div>
+    <h2>A trusted name on SJP Road for over 25 years</h2>
+    <p class="lead">Popular Trading Co is located in one of Bengaluru's busiest commercial hubs. Since 1999 we have supplied factories, contractors, workshops and public sector companies with reliable products and dependable service.</p>
+    <div class="ctas" style="margin-top:26px"><a class="btn olb" href="https://www.populartradingco.com/about">More about us</a></div>
+  </div>
+  <div class="feats">
+    <div class="feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>Genuine, authorized stock</h3><p>Original products from Fenner, PIX, Taparia, Unbrako, Karam and more.</p></div>
+    <div class="feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg></div><h3>Wholesale prices, GST invoice</h3><p>Competitive rates for bulk and loose quantities, billed properly.</p></div>
+    <div class="feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 3h15v13H1zM16 8h4l3 3v5h-7"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div><h3>Same-day dispatch</h3><p>Orders in Bengaluru go out the same day, delivered to your door.</p></div>
+    <div class="feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg></div><h3>Shipping all over India</h3><p>We have supplied customers in more than 22 states.</p></div>
+  </div>
+</div></section>
+
+<section class="how"><div class="in">
+  <div class="sh"><h2>Ordering is simple</h2><p>No catalogue hunting. Tell us what you need and we'll take care of the rest.</p></div>
+  <div class="steps">
+    <div class="step"><b>1</b><h3>Send your requirement</h3><p>WhatsApp a part number, size, photo or brand name. A list of items works too.</p></div>
+    <div class="step"><b>2</b><h3>Get an instant quote</h3><p>We confirm price and availability, with GST included on the invoice.</p></div>
+    <div class="step"><b>3</b><h3>Receive your order</h3><p>Same-day dispatch in Bengaluru, or shipped to you anywhere in India.</p></div>
+  </div>
+  <div class="ctas"><a class="btn wa" href="https://wa.me/919481034537?text=Hi%20Popular%20Trading%20Co%2C%20I%20need%20a%20quote%20for%3A%20"><svg><use href="#wa"/></svg>Start on WhatsApp</a><a class="btn ol" href="tel:+919448064537"><svg><use href="#ph"/></svg>Call Nagaraj: +91 94480 64537</a></div>
+</div></section>
+
+<section><div class="in">
+  <div class="sh"><h2>Trusted by leading organisations</h2><p>We supply public sector companies, manufacturers and contractors across India.</p></div>
+  <div class="clients">
+    <div class="logo-t"><img src="assets/client-isro.png" alt="ISRO"></div>
+    <div class="logo-t"><img src="assets/client-bhel.png" alt="BHEL"></div>
+    <div class="logo-t"><img src="assets/client-hal.png" alt="HAL"></div>
+    <div class="logo-t"><img src="assets/client-kmf.png" alt="KMF Nandini"></div>
+  </div>
+  <div class="rv">
+    <div class="sh"><h2>What our customers say</h2><div class="gscore"><b>5.0</b><span><span class="stars">★★★★★</span><br>48 reviews on Google</span></div></div>
+    <div class="rgrid">
+      <div class="r"><span class="stars">★★★★★</span><p>Best for industrial supplier with a massive option, accessible over phone too, just call and get your materials at door step.</p><div class="who"><span class="av">SD</span><span>Sahoo Deviprasad<small>Google review</small></span></div></div>
+      <div class="r"><span class="stars">★★★★★</span><p>Overall quality, finish, and functionality of the electrical and mechanical hardware parts are found to be good.</p><div class="who"><span class="av">RH</span><span>Ranju HM<small>Google review</small></span></div></div>
+      <div class="r"><span class="stars">★★★★★</span><p>One of the best shops for all mechanical engineering and other engineering requirements, with competitive prices.</p><div class="who"><span class="av">CA</span><span>Chandrashekar Adiga<small>Google review</small></span></div></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="in">
+  <div class="cbox">
+    <h2>Visit or contact us</h2>
+    <dl class="dl">
+      <dt>Address</dt><dd>Popular Trading Co.<br>#48 SJP Road, near City Market,<br>Bengaluru 560002</dd>
+      <dt>Ashish</dt><dd><a href="tel:+919481034537">+91 94810 34537</a></dd>
+      <dt>Nagaraj</dt><dd><a href="tel:+919448064537">+91 94480 64537</a></dd>
+      <dt>Email</dt><dd><a href="mailto:popularnagraj@gmail.com">popularnagraj@gmail.com</a></dd>
+      <dt>Hours</dt><dd>10:30 AM – 7:00 PM</dd>
+      <dt>GSTIN</dt><dd>29ACQPN3601A1ZT</dd>
+    </dl>
+    <div class="ctas" style="margin-top:28px"><a class="btn wa" href="https://wa.me/919481034537"><svg><use href="#wa"/></svg>WhatsApp us</a><a class="btn olb" href="https://maps.google.com/?q=Popular+Trading+Co+SJP+Road+Bengaluru">Get directions</a></div>
+  </div>
+  <div class="cbox">
+    <h2>Request a quote</h2>
+    <form id="qf">
+      <div class="row2"><label>Name<input id="qn" required autocomplete="name"></label><label>Phone<input id="qp" type="tel" required autocomplete="tel"></label></div>
+      <label>Company (optional)<input id="qc" autocomplete="organization"></label>
+      <label>What do you need?<textarea id="qr" rows="4" required placeholder="e.g. Fenner B-52 V-belt × 10, 6205 bearing × 20"></textarea></label>
+      <button class="btn" type="submit">Send request</button>
+      <div class="ok" id="qok">Thank you. We'll call you back shortly with a quote.</div>
+    </form>
+  </div>
+</div></section>
+
+<footer><div class="in">
+  <div class="fg">
+    <div><div class="fl"><img src="assets/logo.png" alt="PTC logo"><b>Popular Trading Co</b></div><p style="margin:0;max-width:34ch">Bearings, V-belts, fasteners, tools and industrial supplies in Bengaluru since 1999.</p></div>
+    <div><h4>Products</h4><ul><li><a href="https://www.populartradingco.com/v-belts">V-Belts</a></li><li><a href="https://www.populartradingco.com/bearings">Bearings</a></li><li><a href="https://www.populartradingco.com/fasteners">Fasteners</a></li><li><a href="https://www.populartradingco.com/tools">Tools</a></li><li><a href="https://www.populartradingco.com/safety-equipment">Safety Equipment</a></li></ul></div>
+    <div><h4>Company</h4><ul><li><a href="https://www.populartradingco.com/about">About</a></li><li><a href="https://www.populartradingco.com/brands">Brands</a></li><li><a href="https://www.populartradingco.com/blog">Blog</a></li><li><a href="https://www.populartradingco.com/industrial-items-price-calculator">Price calculator</a></li></ul></div>
+    <div><h4>Contact</h4><ul><li>Ashish: +91 94810 34537</li><li>Nagaraj: +91 94480 64537</li><li>popularnagraj@gmail.com</li><li>#48 SJP Road, Bengaluru 560002</li></ul></div>
+  </div>
+  <div class="copy"><span>© 2026 Popular Trading Co. All rights reserved.</span><span>GSTIN 29ACQPN3601A1ZT</span></div>
+</div></footer>
+
+<a class="float" href="https://wa.me/919481034537" aria-label="Chat on WhatsApp"><svg><use href="#wa"/></svg></a>
+
+<script>
+document.getElementById('qf').addEventListener('submit',function(e){e.preventDefault();var t='Hi Popular Trading Co, quote request%0AName: '+encodeURIComponent(qn.value)+'%0APhone: '+encodeURIComponent(qp.value)+(qc.value?'%0ACompany: '+encodeURIComponent(qc.value):'')+'%0ANeed: '+encodeURIComponent(qr.value);document.getElementById('qok').style.display='block';window.location.href='https://wa.me/919481034537?text='+t;});
+</script>
+</body>
+</html>
