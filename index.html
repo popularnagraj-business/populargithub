@@ -11,7 +11,7 @@
 /* VOICE work: an established industrial distributor
    IDEA an engineering supply catalogue: clear categories, spec chips, part-number ordering
    PICTURE hero mosaic of the real product photos beside the headline
-   COLOUR subtle: white and warm-grey surfaces, charcoal text and buttons, logo purple only in the logo
+   COLOUR subtle: white and warm-grey surfaces, charcoal text, phiroza (turquoise) accent, logo purple only in the logo
    TYPE Archivo semi-expanded for headings + Inter for text
    LAYOUT utility bar, header, dark hero split text/mosaic, stats strip, brands, catalogue grid, why/how, clients, reviews, contact */
 :root{--ink:#14121c;--mute:#5d5a68;--line:#e6e3ee;--soft:#f6f4fa;--brand:#491f89;--brand2:#6a3fc0;--deep:#160f2b;--deep2:#221843;--wa:#1fa855;--wa2:#18904a;--star:#f5a524}
@@ -187,6 +187,21 @@ form .btn{background:var(--btn)}form .btn:hover{background:var(--btn2)}
 footer{background:#1b1b1b;color:#a6a6a6}
 .copy{border-top-color:rgba(255,255,255,.08)}
 .float{background:var(--wa);box-shadow:0 6px 16px -6px rgba(0,0,0,.3)}
+/* PHIROZA (turquoise) ACCENT on the subtle theme */
+:root{--fz:#0f8a8f;--fz2:#0b6f73;--fzl:#e4f4f4;--fzm:#b9e2e2}
+.wa,form .btn{background:var(--fz)}.wa:hover,form .btn:hover{background:var(--fz2)}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(45% 60% at 100% 0%,rgba(31,170,170,.14),transparent 70%);pointer-events:none}
+.badge{border-color:var(--fzm);color:var(--fz2)}.badge i{background:var(--fz)}
+.stat b{color:var(--fz)}
+.auth .logo-t::after{color:var(--fz2);border-color:var(--fzm);background:var(--fzl)}
+.more a,.card .go{color:var(--fz2)}
+.card:hover{border-color:var(--fzm)}
+.card.cta{background:var(--fzl);border:1px solid var(--fzm)}
+.feat .ic,.r .av{background:var(--fzl);color:var(--fz2)}
+.step b{border-color:var(--fz);color:var(--fz2)}
+nav a:hover,.dl a:hover{color:var(--fz2)}
+input:focus,textarea:focus{outline-color:var(--fz)}
+footer{background:#12292b;color:#a9bfc0}
 </style>
 </head>
 <body>
