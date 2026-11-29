@@ -11,7 +11,7 @@
 /* VOICE work: an established industrial distributor
    IDEA an engineering supply catalogue: clear categories, spec chips, part-number ordering
    PICTURE hero mosaic of the real product photos beside the headline
-   COLOUR white ground, deep brand-purple ink bands (#160f2b), logo purple #491f89, WhatsApp green for every quote action
+   COLOUR subtle: white and warm-grey surfaces, charcoal text and buttons, logo purple only in the logo
    TYPE Archivo semi-expanded for headings + Inter for text
    LAYOUT utility bar, header, dark hero split text/mosaic, stats strip, brands, catalogue grid, why/how, clients, reviews, contact */
 :root{--ink:#14121c;--mute:#5d5a68;--line:#e6e3ee;--soft:#f6f4fa;--brand:#491f89;--brand2:#6a3fc0;--deep:#160f2b;--deep2:#221843;--wa:#1fa855;--wa2:#18904a;--star:#f5a524}
@@ -154,6 +154,39 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
 @media(max-width:900px){.hero .in,.why .in,.contact .in{grid-template-columns:minmax(0,1fr)}.mosaic{grid-template-rows:170px 170px}.stats .grid{grid-template-columns:repeat(3,minmax(0,1fr))}.stat:nth-child(4){border-left:0}.stat:nth-child(n+4){border-top:1px solid var(--line)}.auth{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:22px}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.rgrid,.steps{grid-template-columns:minmax(0,1fr)}.clients{grid-template-columns:repeat(2,minmax(0,1fr))}.why .in{gap:36px}}
 @media(max-width:600px){.top .in span:nth-child(2),.top .in span:nth-child(3){display:none}header .in{height:68px;gap:12px}.logo img{height:42px}.logo small{display:none}.logo b{font-size:16px}header .btn span{display:none}header .btn{padding:10px 12px}.mosaic{grid-template-columns:1fr 1fr;grid-template-rows:150px 150px}.stats .grid{grid-template-columns:repeat(2,minmax(0,1fr))}.stat{padding:18px 16px}.stat b{font-size:28px}.stat:nth-child(n){border-left:0;border-top:1px solid var(--line)}.stat:nth-child(even){border-left:1px solid var(--line)}.stat:first-child,.stat:nth-child(2){border-top:0}.stat:last-child{grid-column:span 2}.auth{grid-template-columns:repeat(2,minmax(0,1fr))}.also{grid-template-columns:repeat(3,minmax(0,1fr))}.also .logo-t:last-child{display:none}.cards,.feats,.row2{grid-template-columns:minmax(0,1fr)}.fg{grid-template-columns:minmax(0,1fr)}.ctas .btn{flex:1 1 100%;justify-content:center}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+/* SUBTLE THEME: neutral white and warm-grey surfaces, charcoal text and buttons, brand purple kept to the logo */
+:root{--ink:#1b1b1b;--mute:#6a6a6a;--line:#e6e4e0;--soft:#f6f6f4;--brand:#491f89;--btn:#1b1b1b;--btn2:#3a3a3a;--wa:#2f8a58;--star:#c99a2e}
+.wa{background:var(--btn)}.wa:hover{background:var(--btn2)}
+.ol{border-color:#d4d2cd;color:var(--ink)}.ol:hover{border-color:var(--ink)}
+.olb:hover{border-color:var(--ink)}
+.top{background:var(--soft);color:var(--mute);border-bottom:1px solid var(--line)}.top b{color:var(--ink)}
+nav a{color:#444}nav a:hover{color:#000}
+.hero{background:#fbfbfa;color:var(--ink)}
+.hero::before{background:linear-gradient(rgba(0,0,0,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(0,0,0,.035) 1px,transparent 1px);background-size:48px 48px;-webkit-mask-image:radial-gradient(70% 90% at 25% 0%,#000,transparent 75%);mask-image:radial-gradient(70% 90% at 25% 0%,#000,transparent 75%)}
+.badge{color:#4a4a4a;background:#fff;border-color:var(--line)}.badge i{background:var(--wa)}
+.hero p.l{color:#555}
+.trust{border-top-color:var(--line);color:var(--mute)}.trust b{color:var(--ink)}
+.mosaic figure{background:#eceae6}
+.mosaic figcaption{background:rgba(255,255,255,.92);color:var(--ink)}
+.stats .grid{box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.stat b{color:var(--ink)}
+.auth .logo-t{border-color:var(--line)}
+.auth .logo-t::after{background:#fff;color:#5a5a5a;border:1px solid var(--line);font-weight:500}
+.more a{color:var(--ink)}
+.card:hover{border-color:#cfccc6}
+.chips span{color:#4a4a4a}
+.card .go{color:var(--ink)}
+.card.cta{background:#fff;color:var(--ink);border:1px dashed #cfccc6}.card.cta p{color:var(--mute)}
+.feat .ic{background:var(--soft);color:var(--ink)}
+.how{background:var(--soft);color:var(--ink)}.how .sh p{color:var(--mute)}
+.step{background:#fff;border-color:var(--line)}.step b{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}.step p{color:var(--mute)}
+.r .av{background:var(--soft);color:var(--ink)}
+.dl a:hover{color:#000}
+input:focus,textarea:focus{outline-color:var(--ink)}
+form .btn{background:var(--btn)}form .btn:hover{background:var(--btn2)}
+footer{background:#1b1b1b;color:#a6a6a6}
+.copy{border-top-color:rgba(255,255,255,.08)}
+.float{background:var(--wa);box-shadow:0 6px 16px -6px rgba(0,0,0,.3)}
 </style>
 </head>
 <body>
