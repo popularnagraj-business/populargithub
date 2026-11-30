@@ -2,6 +2,9 @@ import { createPostStore } from "/js/wix/post-store.js";
 import { card } from "/js/card.js";
 
 var slug = new URLSearchParams(location.search).get("slug") || "";
+// Old post addresses that now live at a new one.
+var MOVED = { "top-pix-dealers": "authorized-pix-dealer-in-bengaluru" };
+if (MOVED[slug]) { location.replace("/post.html?slug=" + encodeURIComponent(MOVED[slug])); slug = MOVED[slug]; }
 var store = createPostStore({ slug: slug, engagement: false });
 var $ = function (id) { return document.getElementById(id); };
 
