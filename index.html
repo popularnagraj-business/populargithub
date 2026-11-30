@@ -202,6 +202,8 @@ footer{background:#1b1b1b;color:#a6a6a6}
 nav a:hover,.dl a:hover{color:var(--fz2)}
 input:focus,textarea:focus{outline-color:var(--fz)}
 footer{background:#12292b;color:#a9bfc0}
+/* SINGLE COLOUR: every accent (logo text, buttons, highlights) is phiroza */
+:root{--brand:#0f8a8f;--brand2:#0b6f73;--wa:#0f8a8f;--wa2:#0b6f73}
 </style>
 </head>
 <body>
@@ -366,7 +368,6 @@ footer{background:#12292b;color:#a9bfc0}
   <div class="copy"><span>© 2026 Popular Trading Co. All rights reserved.</span><span>GSTIN 29ACQPN3601A1ZT</span></div>
 </div></footer>
 
-<a class="float" href="https://wa.me/919481034537" aria-label="Chat on WhatsApp"><svg><use href="#wa"/></svg></a>
 
 <script>
 document.getElementById('qf').addEventListener('submit',function(e){e.preventDefault();var t='Hi Popular Trading Co, quote request%0AName: '+encodeURIComponent(qn.value)+'%0APhone: '+encodeURIComponent(qp.value)+(qc.value?'%0ACompany: '+encodeURIComponent(qc.value):'')+'%0ANeed: '+encodeURIComponent(qr.value);document.getElementById('qok').style.display='block';window.location.href='https://wa.me/919481034537?text='+t;});
