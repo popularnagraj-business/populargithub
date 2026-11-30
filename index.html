@@ -42,7 +42,7 @@ header .in{display:flex;align-items:center;gap:28px;height:78px}
 .logo b{display:block;font:800 19px/1.1 Archivo,sans-serif;font-stretch:115%;letter-spacing:-.01em;color:var(--brand)}
 .logo small{display:block;font-size:12.5px;color:var(--mute)}
 nav{display:flex;gap:26px;font-size:15px;font-weight:500}
-nav a{text-decoration:none;color:#3a3646}nav a:hover{color:var(--brand)}
+nav a{text-decoration:none;color:#3a3646}nav .mm{position:relative}nav .mm>button{all:unset;cursor:pointer;color:inherit;display:inline-flex;align-items:center;gap:4px}nav .mm>button:after{content:"";width:6px;height:6px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:translateY(-2px) rotate(45deg)}nav .mm>div{display:none;position:absolute;right:0;top:100%;padding-top:10px;z-index:50}nav .mm>div>span{display:flex;flex-direction:column;min-width:160px;background:#fff;border:1px solid #e5e5e5;border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.08);padding:6px}nav .mm>div a{padding:9px 12px;border-radius:6px}nav .mm>div a:hover{background:#f3f6f6}nav .mm:hover>div,nav .mm:focus-within>div{display:block}nav a:hover{color:var(--brand)}
 header .btn{min-height:44px;padding:10px 18px}
 /* hero */
 .hero{background:var(--deep);color:#fff;padding-block:clamp(48px,6vw,84px) clamp(96px,9vw,120px);position:relative;overflow:hidden}
@@ -211,7 +211,7 @@ footer{background:#12292b;color:#a9bfc0}
 
 <header><div class="in">
   <a class="logo" href="#"><img src="assets/logo.png" alt="PTC logo"><span><b>Popular Trading Co</b><small>Industrial supplies since 1999</small></span></a>
-  <nav><a href="#products">Products</a><a href="#brands">Brands</a><a href="#why">About</a><a href="/blog.html">Blog</a><a href="#contact">Contact</a></nav>
+  <nav><a href="/">Home</a><a href="#why">About</a><a href="/blog.html">Blog</a><a href="#products">Products</a><a href="#contact">Contact</a><div class="mm"><button type="button" aria-haspopup="true">More</button><div><span><a href="#brands">Brands</a></span></div></div></nav>
   <a class="btn wa" href="https://wa.me/919481034537"><svg><use href="#wa"/></svg><span>WhatsApp us</span></a>
 </div></header>
 
