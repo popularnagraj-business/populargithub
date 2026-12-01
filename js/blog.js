@@ -26,7 +26,7 @@ function render(s) {
   }));
   moreEl.hidden = !s.hasMore;
   moreEl.disabled = s.loadingMore;
-  if (s.posts === null) { statusEl.textContent = "Loading posts…"; postsEl.replaceChildren(); return; }
+  if (s.posts === null) { if (!postsEl.children.length) statusEl.textContent = "Loading posts…"; return; }
   if (s.error) {
     statusEl.textContent = "We couldn't load the posts right now. Please refresh the page.";
   } else if (!s.posts.length) {
