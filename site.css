@@ -101,3 +101,12 @@ header .mnav .btn span{display:inline!important}
 /* SINGLE COLOUR: every accent (logo, buttons, highlights) is phiroza */
 :root{--brand:#0f8a8f;--brand2:#0b6f73;--wa:#0f8a8f;--wa2:#0b6f73}
 .logo img{filter:hue-rotate(-90deg) saturate(.9) brightness(2)}
+
+/* Products dropdown */
+.dd .ddl{display:inline-flex;align-items:center;gap:7px}
+.dd .ddl::after{content:"";width:6px;height:6px;border:solid currentColor;border-width:0 1.6px 1.6px 0;transform:translateY(-2px) rotate(45deg)}
+.dd:focus-within>.ddl,.dd:hover>.ddl{color:var(--fz2,#0b6f73)}
+.dd.pm .menu{left:-14px;right:auto}
+.dd .menu a.sub{padding-left:26px;font-size:14.5px;color:#555}
+.dd .menu hr{border:0;border-top:1px solid #eee;margin:4px 6px}
+.mnav a.msub{padding-left:18px;font-size:16px;color:#444}

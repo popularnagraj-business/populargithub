@@ -3,7 +3,13 @@ import { card } from "/js/card.js";
 
 var slug = new URLSearchParams(location.search).get("slug") || "";
 // Old post addresses that now live at a new one.
-var MOVED = { "top-pix-dealers": "authorized-pix-dealer-in-bengaluru" };
+var MOVED = {};
+// Removed posts: send their old links to the closest page.
+var GONE = { "top-pix-dealers": "/pix.html", "authorized-pix-dealer-in-bengaluru": "/pix.html", "top-bearing-dealers": "/#products" };
+if (GONE[slug]) location.replace(GONE[slug]);
+// Posts with a static page: send visitors and crawlers there.
+var STATIC = {"which-pix-belt-does-your-machine-need":"/blog/which-pix-belt-does-your-machine-need.html","signs-your-v-belt-needs-replacing":"/blog/signs-your-v-belt-needs-replacing.html","how-to-find-the-right-pix-v-belt-size":"/blog/how-to-find-the-right-pix-v-belt-size.html"};
+if (STATIC[slug]) location.replace(STATIC[slug]);
 if (MOVED[slug]) { location.replace("/post.html?slug=" + encodeURIComponent(MOVED[slug])); slug = MOVED[slug]; }
 var store = createPostStore({ slug: slug, engagement: false });
 var $ = function (id) { return document.getElementById(id); };
@@ -28,7 +34,8 @@ function render(s) {
   var p = s.post;
   $("status").textContent = "";
   $("post").hidden = false;
-  document.title = (p.seoTitle || p.title) + " | Popular Trading Co";
+  var pt = p.seoTitle || p.title;
+  document.title = /Popular Trading Co/.test(pt) ? pt : pt + " | Popular Trading Co";
   setMeta("description", p.seoDescription);
   setMeta("og:title", p.seoTitle || p.title, true);
   setMeta("og:description", p.seoDescription, true);

@@ -1,8 +1,10 @@
 // One post card, shared by the blog list and the related-posts strip.
+// Posts that have a static, crawlable page link there; newer posts use the dynamic page.
+var STATIC = {"which-pix-belt-does-your-machine-need":"/blog/which-pix-belt-does-your-machine-need.html","signs-your-v-belt-needs-replacing":"/blog/signs-your-v-belt-needs-replacing.html","how-to-find-the-right-pix-v-belt-size":"/blog/how-to-find-the-right-pix-v-belt-size.html"};
 export function card(p) {
   var a = document.createElement("a");
   a.className = "pc";
-  a.href = "/post.html?slug=" + encodeURIComponent(p.slug);
+  a.href = STATIC[p.slug] || "/post.html?slug=" + encodeURIComponent(p.slug);
   if (p.coverUrl) {
     var ph = document.createElement("div");
     ph.className = "ph";
